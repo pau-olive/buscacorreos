@@ -52,7 +52,7 @@ try {
   const web = await ctx.newPage();
   await web.setViewportSize({ width: 1100, height: 720 });
   await web.goto(`http://${HOST}/`);
-  await web.screenshot({ path: path.join(SHOTS, "web-ejemplo.png") });
+  await web.screenshot({ path: path.join(SHOTS, "03-web-ejemplo.png") });
 
   // 3) Abrir el popup apuntando a la pestaña de la web (popup.html?tab=ID es el modo de pruebas)
   const popup = await ctx.newPage();
@@ -73,19 +73,19 @@ try {
   check(otros.some((o) => o.startsWith("hola@panaderia-lumbre.test") && o.includes("media")), "el buzón general queda como confianza media");
   check(otros.some((o) => o.startsWith("soporte@estudio-pixel.test") && o.includes("baja")), "el correo de otro dominio queda como confianza baja");
   check(!otros.some((o) => o.startsWith("privacidad@")), "descarta buzones de privacidad/legal");
-  await popup.screenshot({ path: path.join(SHOTS, "popup-resultado.png"), fullPage: true });
+  await popup.screenshot({ path: path.join(SHOTS, "01-popup-resultado.png"), fullPage: true });
 
   await popup.click("#btnGuardar");
   await popup.click('.tab[data-tab="guardados"]');
   await popup.waitForSelector("#lista li b");
   await popup.setViewportSize({ width: 400, height: 260 });
   check((await popup.textContent("#nGuardados")) === "1", "guarda el lead");
-  await popup.screenshot({ path: path.join(SHOTS, "popup-guardados.png") });
+  await popup.screenshot({ path: path.join(SHOTS, "02-popup-guardados.png") });
 
   const opts = await ctx.newPage();
   await opts.setViewportSize({ width: 760, height: 620 });
   await opts.goto(`chrome-extension://${extId}/options.html`);
-  await opts.screenshot({ path: path.join(SHOTS, "opciones.png") });
+  await opts.screenshot({ path: path.join(SHOTS, "04-opciones.png") });
 } catch (e) {
   console.error("FALLO", e.message);
   ok = false;

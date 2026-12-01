@@ -23,11 +23,11 @@ Todas salen de `npm run demo`, que carga la extensión de verdad en Chromium con
 
 | Resultado en el popup | Leads guardados |
 |---|---|
-| ![Resultado](docs/screenshots/popup-resultado.png) | ![Guardados](docs/screenshots/popup-guardados.png) |
+| ![Resultado](docs/screenshots/01-popup-resultado.png) | ![Guardados](docs/screenshots/02-popup-guardados.png) |
 
 | Web de ejemplo (inventada) | Opciones (Apollo) |
 |---|---|
-| ![Web de ejemplo](docs/screenshots/web-ejemplo.png) | ![Opciones](docs/screenshots/opciones.png) |
+| ![Web de ejemplo](docs/screenshots/03-web-ejemplo.png) | ![Opciones](docs/screenshots/04-opciones.png) |
 
 ## Arquitectura
 
