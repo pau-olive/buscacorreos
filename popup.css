@@ -1,0 +1,35 @@
+* { box-sizing: border-box; }
+body { width: 400px; margin: 0; font: 13px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; color: #1d2330; background: #fff; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 10px 12px; background: #1d2330; color: #fff; }
+header nav { display: flex; gap: 4px; align-items: center; }
+header a { color: #fff; text-decoration: none; padding: 0 4px; display: inline-flex; }
+.tab { background: transparent; color: #aab; border: 0; padding: 4px 8px; border-radius: 6px; cursor: pointer; }
+.tab.active { background: #3a4256; color: #fff; }
+section { padding: 10px 12px; }
+label { display: block; margin: 6px 0; font-weight: 600; font-size: 12px; }
+input, select { width: 100%; padding: 6px 8px; border: 1px solid #ccd; border-radius: 6px; font: inherit; margin-top: 3px; }
+button { padding: 7px 10px; border: 1px solid #ccd; background: #f4f5f8; border-radius: 6px; cursor: pointer; font: inherit; margin-top: 8px; }
+button.primary { background: #2f6fed; border-color: #2f6fed; color: #fff; width: 100%; font-weight: 600; }
+button:disabled { opacity: .5; cursor: default; }
+.muted { color: #667; font-size: 12px; }
+.hidden { display: none !important; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 6px; }
+.row { display: flex; gap: 6px; }
+.row button { flex: 1; }
+h3 { margin: 14px 0 4px; font-size: 13px; }
+#resultado { margin-top: 8px; }
+.card { border: 1px solid #dde; border-radius: 8px; padding: 8px 10px; }
+.email { font-size: 15px; font-weight: 700; word-break: break-all; }
+.badge { display: inline-block; font-size: 11px; padding: 1px 7px; border-radius: 10px; margin-left: 6px; vertical-align: middle; font-weight: 600; }
+.b-high { background: #d8f5e1; color: #116633; }
+.b-medium { background: #fff1c9; color: #7a5a00; }
+.b-low { background: #fde0e0; color: #9b1c1c; }
+.b-checked { background: #dfe8ff; color: #1d3f99; }
+.copy { margin: 0 0 0 6px; padding: 1px 6px; font-size: 11px; }
+ul { padding-left: 16px; margin: 6px 0; }
+#otros li, #lista li { margin: 4px 0; }
+#lista { list-style: none; padding: 0; }
+#lista li { border-bottom: 1px solid #eef; padding: 6px 0; }
+#lista .del { float: right; margin: 0; padding: 0 6px; }
+a { color: #2f6fed; }
+footer { padding: 6px 12px 10px; border-top: 1px solid #eef; }

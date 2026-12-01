@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Buscacorreos",
+  "version": "1.0.0",
+  "description": "Encuentra el correo de la persona o negocio que estás viendo: bio, su web y páginas de contacto, y Apollo opcional. Nunca se inventa una dirección.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Buscacorreos",
+    "default_icon": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" }
+  },
+  "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "options_page": "options.html"
+}

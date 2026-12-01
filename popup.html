@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header>
+  <strong>Buscacorreos</strong>
+  <nav>
+    <button class="tab active" data-tab="buscar">Buscar</button>
+    <button class="tab" data-tab="guardados">Guardados <span id="nGuardados">0</span></button>
+    <a href="options.html" target="_blank" title="Opciones (Apollo)" aria-label="Opciones"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></a>
+  </nav>
+</header>
+
+<section id="buscar">
+  <p id="pagina" class="muted"></p>
+
+  <label>Nombre
+    <input id="nombre" placeholder="Nombre y apellido (o del negocio)">
+  </label>
+  <label>Web a revisar
+    <select id="webSel"></select>
+  </label>
+  <input id="webManual" class="hidden" placeholder="https://suweb.com">
+
+  <button id="btnBuscar" class="primary">Buscar correo</button>
+  <p id="progreso" class="muted"></p>
+
+  <div id="resultado" class="hidden">
+    <div id="principal"></div>
+    <details id="otrosBox" class="hidden"><summary>Otros correos encontrados (<span id="nOtros"></span>)</summary><ul id="otros"></ul></details>
+    <ul id="notas" class="muted"></ul>
+  </div>
+
+  <div id="apollo" class="hidden">
+    <h3>Apollo <span class="muted">(1 crédito si lo encuentra, 0 si no)</span></h3>
+    <div class="grid">
+      <input id="apFirst" placeholder="Nombre">
+      <input id="apLast" placeholder="Apellido(s)">
+      <input id="apDomain" placeholder="Dominio web (ej. empresa.com)">
+      <input id="apOrg" placeholder="Empresa">
+    </div>
+    <input id="apLinkedin" placeholder="URL de LinkedIn (opcional)">
+    <button id="btnApollo">Buscar en Apollo</button>
+    <p id="apolloMsg" class="muted"></p>
+  </div>
+  <p id="sinApollo" class="muted hidden">¿Más correos de trabajo? Pon tu clave de Apollo en <a href="options.html" target="_blank">Opciones</a>.</p>
+
+  <button id="btnGuardar" class="hidden">Guardar lead</button>
+</section>
+
+<section id="guardados" class="hidden">
+  <div class="row">
+    <button id="btnCsv" class="primary">Exportar CSV</button>
+    <button id="btnBorrarTodo">Vaciar</button>
+  </div>
+  <ul id="lista"></ul>
+</section>
+
+<footer class="muted">Nunca se inventa una dirección. Un correo publicado sigue siendo un dato personal: úsalo con base legal (RGPD).</footer>
+<script type="module" src="popup.js"></script>
+</body>
+</html>

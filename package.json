@@ -1,0 +1,16 @@
+{
+  "name": "buscacorreos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Extensión de Chrome/Edge que encuentra el correo publicado de la persona o negocio que estás viendo, sin inventar direcciones.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Pau Olivé",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "demo": "node scripts/demo.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.59.0"
+  }
+}
